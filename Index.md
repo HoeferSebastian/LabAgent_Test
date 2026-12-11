@@ -2,7 +2,7 @@
 
 Automatisch von LabAgent.NET generiert und bei jeder Änderung im Verzeichnis aktualisiert - manuelle Änderungen an dieser Datei gehen beim nächsten Refresh verloren.
 
-Zuletzt aktualisiert: 2026-10-07 15:40:22
+Zuletzt aktualisiert: 2026-12-11 12:24:56
 
 ## Struktur
 
@@ -24,8 +24,7 @@ Zuletzt aktualisiert: 2026-10-07 15:40:22
 
 ### Sonstiges (Workspace-Wurzel)
 
-- `scripts/`
-- `.gitignore` (93 B, geändert 2026-10-07 14:41)
-- `gcm_login_out.txt` (0 B, geändert 2026-10-07 13:39)
-- `gcm_trace.log` (930 B, geändert 2026-10-07 13:38)
-- `README.md` (1,4 KB, geändert 2026-10-07 15:40)
+- `appcontainer/`
+- `__pycache__/`
+- `.gitignore` (96 B, geändert 2026-12-11 12:21)
+- `README.md` (3,9 KB, geändert 2026-12-11 12:24)
